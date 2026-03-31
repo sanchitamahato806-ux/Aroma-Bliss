@@ -1,0 +1,250 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aroma Bliss Candles</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins}
+
+body{background:#fafafa;color:#333}
+
+/* NAV */
+header{
+position:fixed;
+width:100%;
+background:rgba(255,255,255,0.8);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 30px;
+}
+
+.logo{font-weight:700;color:#d2691e}
+
+nav a{margin-left:20px;text-decoration:none;color:#333}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('https://i.imgur.com/p0hFKCU.jpeg') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#fff;
+text-align:center;
+position:relative;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.5);
+}
+
+.hero-content{position:relative;z-index:2}
+
+.hero h1{font-size:42px;margin-bottom:10px}
+.hero p{font-size:18px}
+
+/* PRODUCTS */
+.products{
+padding:100px 20px;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+max-width:1100px;
+margin:auto;
+}
+
+.card{
+background:#fff;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{transform:translateY(-10px)}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-content{padding:15px}
+
+.price{color:#d2691e;font-weight:bold;margin:10px 0}
+
+button{
+padding:10px 18px;
+border:none;
+background:#d2691e;
+color:#fff;
+border-radius:20px;
+cursor:pointer;
+}
+
+/* TRUST SECTION */
+.trust{
+padding:50px;
+text-align:center;
+background:#fff;
+}
+
+.trust p{
+margin:10px 0;
+font-weight:500;
+}
+
+/* CONTACT */
+.contact{
+padding:80px;
+text-align:center;
+background:#fafafa;
+}
+
+.btn{
+background:#d2691e;
+padding:12px 25px;
+color:#fff;
+border-radius:30px;
+text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+background:#111;
+color:#fff;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+.hero h1{font-size:28px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">🕯️ Aroma Bliss</div>
+<div>
+<a href="#">Home</a>
+<a href="#products">Shop</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Handmade Candles That Feel Premium</h1>
+<p>Relax • Refresh • Rejuvenate</p>
+</div>
+</section>
+
+<section class="products" id="products">
+<h2>Our Collection</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://i.imgur.com/Dgfsw2g.jpeg">
+<div class="card-content">
+<h3>Luxury Candle</h3>
+<p class="price">₹299</p>
+<button onclick="order('Luxury Candle')">Order</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/BFISviN.jpeg">
+<div class="card-content">
+<h3>Rose Candle</h3>
+<p class="price">₹349</p>
+<button onclick="order('Rose Candle')">Order</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/2oSyevo.jpeg">
+<div class="card-content">
+<h3>Aroma Candle</h3>
+<p class="price">₹279</p>
+<button onclick="order('Aroma Candle')">Order</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/S8uPrM0.jpeg">
+<div class="card-content">
+<h3>Gift Candle</h3>
+<p class="price">₹399</p>
+<button onclick="order('Gift Candle')">Order</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/8PeGk8i.jpeg">
+<div class="card-content">
+<h3>Decor Candle</h3>
+<p class="price">₹259</p>
+<button onclick="order('Decor Candle')">Order</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="trust">
+<p>⭐ 50+ Happy Customers</p>
+<p>🚚 Free Delivery Available</p>
+<p>🌿 100% Natural Soy Wax</p>
+</section>
+
+<section class="contact" id="contact">
+<h2>Order via WhatsApp</h2>
+<br>
+<a href="https://wa.me/91XXXXXXXXXX" class="btn">Chat Now</a>
+</section>
+
+<footer>
+<p>© 2026 Aroma Bliss Candles</p>
+</footer>
+
+<script>
+function order(product){
+window.open(`https://wa.me/91XXXXXXXXXX?text=Hi, I want to order ${product}`);
+}
+</script>
+
+</body>
+</html>!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
